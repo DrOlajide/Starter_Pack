@@ -77,3 +77,8 @@ outreg2 using Table1.xls, stats(coef tstat) e(F Durbin Sargan Wald)replace
 ivregress 2sls ik sk ck mpr fdi c.mpr##c.fdi (l2.ik = l2.sk l2.ck l2.mpr l2.fdi)
 outreg2 using Table2.xls, stats (coef tstat) e(F Durbin Sargan Wald)replace
 
+
+ivregress 2sls ik sk ck mpr fdi (l2.ik = l2.sk l2.ck l2.mpr l2.fdi)
+outreg2 using Table1.xls, stats(coef tstat) e(F Durbin Sargan Wald)replace	
+ivregress 2sls ik sk ck mpr fdi c.mpr##c.fdi (l2.ik = l2.sk l2.ck l2.mpr l2.fdi)
+outreg2 using Table2.xls, stats (coef tstat) e(F Durbin Sargan Wald)replace
